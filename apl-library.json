@@ -1,20 +1,20 @@
 {
-  "name": "llm_lab",
-  "package": "llm-lab",
-  "version": "1.0.0",
-  "title": "مكتبة llm_lab — مكتبة llm_lab للغة APL للغة APL",
-  "description": "مكتبة llm_lab للغة APL. كلمات عربية للغة APL تلف حزمة llm_lab.",
-  "entry": "llm_lab_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "llm-lab"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "llm_lab"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-llm_lab"
+ "name": "llm_lab",
+ "package": "llm-lab",
+ "version": "1.0.0",
+ "title": "مكتبة llm_lab للغة APL",
+ "description": "مكتبة llm_lab للغة APL. كلمات عربية للغة APL تلف حزمة llm_lab.",
+ "entry": "llm_lab_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "llm-lab"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "llm_lab"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-llm_lab"
 }
