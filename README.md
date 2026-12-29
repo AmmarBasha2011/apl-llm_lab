@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة llm_lab للغة APL
 
 مكتبة llm_lab للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `llm_lab`.
